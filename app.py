@@ -21,6 +21,16 @@ quantity = int(quantity_input)
 total_sales = price * quantity
 
 # Daily TARGET
-# daily_sales_target = 100000
+daily_sales_target = 100000
 progress_percentage = (total_sales / daily_sales_target) * 100
 
+# Task 4: Display results
+
+print("\n----- Saif Enterprise Daily Sales Report -----")
+print(f"Tool: {tool_name}")
+print(f"Unit price: {price:.2f} BDT")
+print(f"Quantity sold: {quantity}")
+print(f"Total sales: {total_sales:.2f} BDT")
+print(f"Daily sales target: {daily_sales_target:.2f} BDT")
+print(f"Progress toward target: {progress_percentage:.1f}%")
+print("---------------------------------------------")
