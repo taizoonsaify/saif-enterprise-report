@@ -12,10 +12,13 @@ price_input = input("Enter the price per unit in BDT: ")
 quantity_input = input("Enter the number of units sold today: ")
 
 # Task 3: Convert input to numbers and calculate totals
-
-#Convert inputs to numeric types
-price = float(price_input)
-quantity = int(quantity_input)
+# Change task 3 to safely convert the price and quantity to numbers (Task 5)
+try:
+    price = float(price_input)      
+    quantity = int(quantity_input) 
+except ValueError:
+    print("\nError: Please enter numbers only for price and quantity.")
+    exit()
 
 # Perform simple sales calculations
 total_sales = price * quantity
@@ -34,3 +37,5 @@ print(f"Total sales: {total_sales:.2f} BDT")
 print(f"Daily sales target: {daily_sales_target:.2f} BDT")
 print(f"Progress toward target: {progress_percentage:.1f}%")
 print("---------------------------------------------")
+
+
